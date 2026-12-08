@@ -1,10 +1,10 @@
 {
- "versionCode": 40,
- "versionName": "0.17",
+ "versionCode": 41,
+ "versionName": "0.18",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Rito ambrosiano: nella pagina della Messa non si cambia più giorno, perché l'Ordinario è lo stesso ogni giorno",
-  "Rito ambrosiano: il Calendario avvisa che mostra il calendario romano, in attesa di quello ambrosiano",
-  "Librerie e strumenti di compilazione aggiornati"
+  "Rito ambrosiano: calendario ambrosiano del Messale del 1954 (dal 2026 al 2035), con Avvento di sei settimane, tempi, feste dei santi ambrosiani, commemorazioni e colori (compreso il morello)",
+  "Rito ambrosiano: nella pagina della Messa si torna a cambiare giorno; sopra l'Ordinario compaiono la festa, il colore e le commemorazioni del giorno",
+  "Il Proprio ambrosiano (testi della Messa di ogni giorno) è ancora in preparazione"
  ]
 }
