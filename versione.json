@@ -1,9 +1,10 @@
 {
- "versionCode": 38,
- "versionName": "0.15",
+ "versionCode": 39,
+ "versionName": "0.16",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Diocesi di Milano: Ordinario della Messa ambrosiana (Messale del 1954), in latino e con traduzione italiana provvisoria",
-  "Calendario e Proprio ambrosiani in preparazione; l'avviso ricorda che Monza, Treviglio e Trezzo sull'Adda seguono il rito romano"
+  "Milano, Bergamo, Como, Lodi e Novara si scelgono due volte: \"(rito romano)\" e \"(rito ambrosiano)\"",
+  "Con il rito ambrosiano la pagina della Messa mostra l'Ordinario ambrosiano al posto del Messale Romano; accanto alla diocesi compare \"Rito ambrosiano\" invece della scelta 1920/1955/1962",
+  "Chi aveva scelto una di queste diocesi si ritrova la versione \"(rito romano)\""
  ]
 }
