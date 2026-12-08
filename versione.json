@@ -1,10 +1,10 @@
 {
- "versionCode": 43,
- "versionName": "0.20",
+ "versionCode": 44,
+ "versionName": "0.21",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Rito ambrosiano: Proprio del tempo di Natale dal Messale Ambrosiano Quotidiano (1954), con la traduzione di don Cesare Dotta: Vigilia, le tre Messe di Natale (si sceglie quale leggere), S. Stefano, S. Giovanni, SS. Innocenti, S. Tommaso di Cantorbery, S. Eugenio, S. Silvestro, Circoncisione, Domenica dopo il Natale, Vigilia dell'Epifania, Epifania e giorni della sua ottava",
-  "Rito ambrosiano: le commemorazioni dell'Ottava e dei santi compaiono dopo le orazioni a cui sono unite",
-  "Calendario ambrosiano: corretti i giorni di febbraio prima della Settuagesima, che in alcuni anni comparivano come domeniche di Avvento"
+  "Rito ambrosiano: la Messa della Cristoforia (7 gennaio, ritorno di Gesù dall'Egitto)",
+  "Rito ambrosiano: le Messe delle feste dei santi di gennaio, dal SS. Nome di Gesù a S. Giulio, dal Messale Ambrosiano Quotidiano (1954) con la traduzione di don Cesare Dotta; le commemorazioni del giorno sono indicate in testa",
+  "Rito ambrosiano: il Comune dei santi (Martire, Martire e Pontefice, più Martiri, Confessore e Pontefice, Confessore Sacerdote, Dottore, Confessore o Abate, Vergine e Martire, Matrona), da cui prendono le parti non proprie"
  ]
 }
