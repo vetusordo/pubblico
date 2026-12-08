@@ -1,10 +1,10 @@
 {
- "versionCode": 42,
- "versionName": "0.19",
+ "versionCode": 43,
+ "versionName": "0.20",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Rito ambrosiano: Proprio del tempo di Avvento dal Messale Ambrosiano Quotidiano (1954), in latino con la traduzione di don Cesare Dotta: le sei domeniche, le ferie e le ferie «de Exceptato»",
-  "Rito ambrosiano: l'Ingressa, le orazioni, le letture, il Prefazio, il Confrattorio e il Transitorio del giorno compaiono al loro posto nell'Ordinario; nelle ferie si dice la Messa della domenica precedente con rito feriale",
-  "Gli altri tempi e le feste dei santi sono ancora in preparazione"
+  "Rito ambrosiano: Proprio del tempo di Natale dal Messale Ambrosiano Quotidiano (1954), con la traduzione di don Cesare Dotta: Vigilia, le tre Messe di Natale (si sceglie quale leggere), S. Stefano, S. Giovanni, SS. Innocenti, S. Tommaso di Cantorbery, S. Eugenio, S. Silvestro, Circoncisione, Domenica dopo il Natale, Vigilia dell'Epifania, Epifania e giorni della sua ottava",
+  "Rito ambrosiano: le commemorazioni dell'Ottava e dei santi compaiono dopo le orazioni a cui sono unite",
+  "Calendario ambrosiano: corretti i giorni di febbraio prima della Settuagesima, che in alcuni anni comparivano come domeniche di Avvento"
  ]
 }
