@@ -1,10 +1,10 @@
 {
- "versionCode": 39,
- "versionName": "0.16",
+ "versionCode": 40,
+ "versionName": "0.17",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Milano, Bergamo, Como, Lodi e Novara si scelgono due volte: \"(rito romano)\" e \"(rito ambrosiano)\"",
-  "Con il rito ambrosiano la pagina della Messa mostra l'Ordinario ambrosiano al posto del Messale Romano; accanto alla diocesi compare \"Rito ambrosiano\" invece della scelta 1920/1955/1962",
-  "Chi aveva scelto una di queste diocesi si ritrova la versione \"(rito romano)\""
+  "Rito ambrosiano: nella pagina della Messa non si cambia più giorno, perché l'Ordinario è lo stesso ogni giorno",
+  "Rito ambrosiano: il Calendario avvisa che mostra il calendario romano, in attesa di quello ambrosiano",
+  "Librerie e strumenti di compilazione aggiornati"
  ]
 }
