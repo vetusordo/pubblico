@@ -1,9 +1,10 @@
 {
- "versionCode": 48,
- "versionName": "0.24",
+ "versionCode": 49,
+ "versionName": "0.26",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Votive e Defunti: un menù in alto per scegliere il gruppo (Votive, Orazioni votive, Defunti, Comune dei Santi) senza scorrere tutto l'elenco",
-  "Rito ambrosiano: l'indice delle sezioni ora funziona anche nella Messa ambrosiana e nelle Messe votive e dei defunti, per andare subito alla parte della Messa che serve"
+  "Rito romano, Votive e Defunti completati dal Messale del 1962, con la traduzione italiana: le Messe votive dei giorni della settimana (Trinità, Angeli, Apostoli, Spirito Santo, Santissimo Sacramento, Gesù Cristo Sommo Sacerdote, Santa Croce, Passione, Sacro Cuore, Cuore Immacolato di Maria)",
+  "Messe per varie necessità (Missæ votivæ ad diversa), nell'ordine del Messale: elezione del Papa, Vescovo, sposi (con la benedizione nuziale), professione religiosa, vocazioni, difesa e unità della Chiesa, tempo di guerra, pace, epidemia, remissione dei peccati, pellegrini e viaggiatori, infermi, buona morte, qualsiasi necessità, ringraziamento; per le occasioni in cui il Messale dà solo le orazioni (consacrazione di un Vescovo, Ordini, Abate, Badessa, Vergini, cimitero, anniversario di matrimonio…) ci sono le orazioni con la rubrica",
+  "Messe per i Defunti: anche la Messa nel giorno della morte o della sepoltura e quella dell'anniversario; nuove sezioni Orazioni votive e Orazioni per i Defunti"
  ]
 }
