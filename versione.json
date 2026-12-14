@@ -1,9 +1,9 @@
 {
- "versionCode": 47,
- "versionName": "0.23",
+ "versionCode": 48,
+ "versionName": "0.24",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Nuova sezione «Votive e Defunti» nel menu in basso: le Messe votive, le Orazioni votive, le Messe per i Defunti e il Comune dei Santi del rito ambrosiano, da aprire in qualunque giorno; per il rito romano è in preparazione",
-  "Rito ambrosiano: tolto dalla Messa del giorno il bottone «Messe votive e dei defunti», sostituito dalla nuova sezione"
+  "Votive e Defunti: un menù in alto per scegliere il gruppo (Votive, Orazioni votive, Defunti, Comune dei Santi) senza scorrere tutto l'elenco",
+  "Rito ambrosiano: l'indice delle sezioni ora funziona anche nella Messa ambrosiana e nelle Messe votive e dei defunti, per andare subito alla parte della Messa che serve"
  ]
 }
