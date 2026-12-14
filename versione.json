@@ -1,13 +1,9 @@
 {
- "versionCode": 46,
- "versionName": "0.22",
+ "versionCode": 47,
+ "versionName": "0.23",
  "url": "https://github.com/vetusordo/pubblico/releases/latest/download/MissaleRomanum.apk",
  "novita": [
-  "Rito ambrosiano: completato il Proprio del tempo dal Messale Ambrosiano Quotidiano (1954) con la traduzione di don Cesare Dotta: domeniche dopo l'Epifania, Settuagesima, Quaresima, Settimana santa con i suoi riti, Pasqua e il tempo pasquale, Ascensione, Pentecoste, domeniche dopo Pentecoste, dopo la Decollazione e dopo la Dedicazione, Cristo Re",
-  "Rito ambrosiano: le Messe delle feste dei santi di tutto l'anno e delle vigilie, con le commemorazioni del giorno",
-  "Rito ambrosiano: Comune della Vigilia di un Apostolo e di un Martire, della Dedicazione e della Consacrazione di una Chiesa e di un Altare",
-  "Rito ambrosiano: Messe votive (della settimana, della SS. Trinità, di ringraziamento, degli Angeli Custodi, per la Pace, della B. Vergine e altre), Celebrazione del Matrimonio con la Messa per gli Sposi, e le Orazioni votive per le varie necessità",
-  "Rito ambrosiano: Messe per i Defunti; il 2 novembre le tre Messe della Commemorazione di tutti i Fedeli Defunti, a scelta (si apre sulla I, che va celebrata in ogni caso)",
-  "Rito ambrosiano: nuovo elenco «Messe votive e dei defunti» per aprire, in qualunque giorno, le Messe del Comune, votive e per i Defunti"
+  "Nuova sezione «Votive e Defunti» nel menu in basso: le Messe votive, le Orazioni votive, le Messe per i Defunti e il Comune dei Santi del rito ambrosiano, da aprire in qualunque giorno; per il rito romano è in preparazione",
+  "Rito ambrosiano: tolto dalla Messa del giorno il bottone «Messe votive e dei defunti», sostituito dalla nuova sezione"
  ]
 }
